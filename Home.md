@@ -1,1 +1,5 @@
-Welcome to the community-content wiki!
+Welcome to the Community Content wiki!
+
+Here you will find additional information about using content in this repo and any active incentives from Microsoft.
+
+- ["Season of AI" FAQs](https://github.com/microsoft/community-content/wiki/Season-of-AI:-FAQs)
