@@ -4,7 +4,7 @@
 
 1. **Who can participate?**
 
-    Any speaker who has scheduled a Microsoft AI event and is listed as speaker for one of the four participating User Groups on Meetup.
+    Any speaker who has scheduled a Microsoft AI event and is listed as speaker for one of the five participating User Groups on Meetup.
 
     Participating Meetup User Groups include: 
     1. [Azure Tech Groups](https://www.meetup.com/pro/azuretechgroups/)
