@@ -19,7 +19,7 @@
 
     The first 250 speakers who secure a speaking slot in one of the Meetup Pro Networks below will be eligible for a speaker gift and stickers to hand out at their event.
 
-    To be eligible, please fill out the [FORM]. Be sure to include the link to your scheduled Meetup event link available and that you are listed as the speaker.
+    To be eligible, please fill out the form at: https://aka.ms/registerSeasonofAI. Be sure to include the link to your scheduled Meetup event link available and that you are listed as the speaker.
 
     The free gift offer ends on June 30<sup>th</sup> at 9 am Pacific Daylight Time (GMT-8), or while supplies last (whichever comes first).
 
@@ -31,7 +31,7 @@
 
 1. **When can I sign up for the community pilot?**
 
-    Speakers can work with Meetup user group leaders to schedule their event. When the speaker has their event link and they are listed as speaker they can complete the [FORM]
+    Speakers can work with Meetup user group leaders to schedule their event. When the speaker has their event link and they are listed as speaker they can complete the form at: https://aka.ms/registerSeasonofAI
 
 1. **What are the key dates?**
 
