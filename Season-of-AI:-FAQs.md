@@ -25,6 +25,11 @@
 
     Meetup user group talks to occur between May 24 and August 31, 2024.
 
+1. **How do I make sure I'm listed as the Speaker in my Season of AI Meetup event?**
+
+    Ask the user group leader to check the "This event has a speaker" box when creating or editing the event in Meetup. They should add the speaker's name, bio, and a photo (optional). 
+
+
 1. **When does community pilot start?**
 
     The Microsoft AI community pilot starts the week of April 8<sup>th</sup>
