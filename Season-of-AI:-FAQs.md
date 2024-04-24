@@ -92,3 +92,8 @@
 1. **It looks like the free offer is closed. Will there be similar offers in the future?**
 
     The "Season of AI" is a pilot and if successful, we want to do more offers like this in the future.
+
+1. **Will speakers and participants have access to Microsoft's AI services?**
+
+    No, participants nor speakers will be provided access to Azure OpenAI or other AI services.  Speakers would need to have their own access to AI services, and if they don't, they'd need to rely on pre-recorded demos. 
+
