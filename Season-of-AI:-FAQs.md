@@ -29,6 +29,9 @@
 
     Ask the user group leader to check the "This event has a speaker" box when creating or editing the event in Meetup. They should add the speaker's name, bio, and a photo (optional). 
 
+1. **I’m a speaker at a Microsoft Reactor and other Season of AI events are scheduled here, can I get a free gift?**
+
+    Yes, as long as you are a) listed as a speaker in the Microsoft Reactor Meetup ([Microsoft Reactor | Meetup Pro),](https://www.meetup.com/pro/microsoft-reactor/) and b) the topic on Microsoft AI products and services.  Reminder that speaker gifts are limited to one per speaker.
 
 1. **When does community pilot start?**
 
