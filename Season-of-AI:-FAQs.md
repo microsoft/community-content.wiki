@@ -15,6 +15,10 @@
 
     The first 250 eligible speakers will receive the free gift offer. The free gift offer ends on June 30<sup>th</sup> at 9 am Pacific Daylight Time (GMT-8), or while supplies last (whichever comes first).
 
+1. **Why are user groups limited to certain Meetup Pro Network groups?**
+
+    Meetup Pro networks are the most consistent means of verifying that a) the user group is active, and b) a speaking spot has been secured. 
+
 1. **What do I need to do to join? Get a free gift? How do I sign up?**
 
     The first 250 speakers who secure a speaking slot in one of the Meetup Pro Networks below will be eligible for a speaker gift and stickers to hand out at their event.
