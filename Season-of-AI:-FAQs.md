@@ -71,11 +71,15 @@
 
 1. **I don’t see any Microsoft AI content in the GitHub repo. When will it be available?**
 
-    Microsoft AI content will be available in early May, before Microsoft Build (May 21 to 24). Additional content may be added after Build, so check back regularly for new content and updates.
+    Microsoft AI content will be available in early May, before Microsoft Build (May 21 to 24). Additional content may be added after Build, so check back regularly for new content and updates. The talks we're offering (so far) will cover "Generative AI for .NET Developers" and "Introduction to Azure AI Studio," of which Azure OpenAI will be a component.
 
 1. **Where do I get the content for my talk?**
 
     You can find Microsoft AI, such as Azure Open AI, curated content in this GitHub repo. (If you don't see any content yet, it will be added soon!)
+
+1. **What is the content format?**
+
+    The format is a user group talk, typically a 45 to 60 minute presentation with slides/demos/Q&A. 
 
 1. **What happens after my talk?**
 
