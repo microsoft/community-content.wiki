@@ -1,3 +1,7 @@
+### Find "Season of AI" events happening in your area. Use "Ctrl+F" in your browser to quickly search for your country, state, or city. 
+
+Page is updated weekly with new confirmed events.
+
 | Event                                                                                                                                                             | Date                      | Group City      | Group Country  | Group State |
 |-------------------------------------------------------------------------------------------------------------------------------------------------------------------|---------------------------|-----------------|----------------|-------------|
 | [Microsoft Cloud MeetUp - Intro to Azure AI Studio](https://www.meetup.com/baltimore-cloud/events/297612987/ )                                                    | Tuesday, May 28, 2024     | Aberdeen        | USA            | MD          |
