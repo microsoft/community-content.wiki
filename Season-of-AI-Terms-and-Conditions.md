@@ -20,7 +20,7 @@ To be eligible for the free gift offer, registrants must do the following:
 2.  Provide link below to the scheduled Microsoft AI Meetup event.
 3.  Ensure your name is listed as a Speaker. 
 Program participation closes on June 30, 2024 at 9 AM Pacific Daylight Time (GMT – 8).
-Participating Meetup User Groups include:  Azure Tech Groups, The Global AI Community, .NET Foundation, Azure Data Tech Groups, and Microsoft Reactor.
+User groups in the Microsoft supported Meetup Pro Network, active groups on the Meetup platform, Microsoft Reactor, Global AI Community, Microsoft Gold Student Ambassador, India Azure Developer Community.
 
 **5. Selection**
 
@@ -40,5 +40,5 @@ Simplified Chinese: 本活动需要将您的个人数据传输到微软运营所
 
 - Items of Personal Information to be Collected: First Name, Last Name, Email Address, Phone Number, Company name and size, Job Title, Country/Region of residence, and any other fields visible on this form.
  - Purpose of Collection and Use: Microsoft will use the data for the purpose described on this form 
- - Retention/Use Period of Personal Information: As long as needed to provide the service(s) you are requesting
-You have the right to refuse the collection and use of your personal information as set forth above. However, if you refuse, you may not be able to receive the benefits described under Purpose of Collection & Use. Privacy Statement, Microsoft Privacy Statement, https://privacy.microsoft.com/en-us/privacystatement 
+ - Retention/Use Period of Personal Information: **As long as needed to provide the service(s) you are requesting**
+You have the right to refuse the collection and use of your personal information as set forth above. However, if you refuse, you may not be able to receive the benefits described under Purpose of Collection & Use. Privacy Statement, Microsoft Privacy Statement, https://go.microsoft.com/fwlink/?LinkId=521839>?
