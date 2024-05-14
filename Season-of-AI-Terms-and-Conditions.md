@@ -21,6 +21,7 @@ To be eligible for the free gift offer, registrants must do the following:
 3.  Ensure your name is listed as a Speaker.
 
 Program participation closes on June 30, 2024 at 9 AM Pacific Daylight Time (GMT – 8).
+
 User groups in the Microsoft supported Meetup Pro Network, active groups on the Meetup platform, Microsoft Reactor, Global AI Community, Microsoft Gold Student Ambassador, India Azure Developer Community.
 
 **5. Selection**
