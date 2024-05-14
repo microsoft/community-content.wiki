@@ -42,4 +42,4 @@ Simplified Chinese: 本活动需要将您的个人数据传输到微软运营所
 - Items of Personal Information to be Collected: First Name, Last Name, Email Address, Phone Number, Company name and size, Job Title, Country/Region of residence, and any other fields visible on this form.
  - Purpose of Collection and Use: Microsoft will use the data for the purpose described on this form 
  - Retention/Use Period of Personal Information: **As long as needed to provide the service(s) you are requesting**
-You have the right to refuse the collection and use of your personal information as set forth above. However, if you refuse, you may not be able to receive the benefits described under Purpose of Collection & Use. Privacy Statement, Microsoft Privacy Statement, https://go.microsoft.com/fwlink/?LinkId=521839>?
+You have the right to refuse the collection and use of your personal information as set forth above. However, if you refuse, you may not be able to receive the benefits described under Purpose of Collection & Use. Privacy Statement, Microsoft Privacy Statement, https://go.microsoft.com/fwlink/?LinkId=521839
