@@ -4,38 +4,27 @@
 
 1. **Who can participate?**
 
-    Any speaker who has scheduled a Microsoft AI event and is listed as speaker for one of the five participating User Groups on Meetup.
-
-    Participating Meetup User Groups include: 
-    1. [Azure Tech Groups](https://www.meetup.com/pro/azuretechgroups/)
-    2. [The Global AI Community](https://www.meetup.com/pro/the-global-ai-community/)
-    3. [.NET Foundation](https://www.meetup.com/pro/dotnet/)
-    4. [Azure Data Tech Groups](https://www.meetup.com/pro/azuredatatechgroups/)
-    5. [Microsoft Reactor](https://www.meetup.com/pro/microsoft-reactor/)
+    Any speaker who has scheduled a Microsoft AI event in the participating user groups and programs. These include - User groups in the Microsoft supported Meetup Pro Network, active groups on the Meetup platform, Microsoft Reactor, Global AI Community, Microsoft Gold Student Ambassador, India Azure Developer Community.
 
     The first 250 eligible speakers will receive the free gift offer. The free gift offer ends on June 30<sup>th</sup> at 9 am Pacific Daylight Time (GMT-8), or while supplies last (whichever comes first).
-
-1. **Why are user groups limited to certain Meetup Pro Network groups?**
-
-    Meetup Pro networks are the most consistent means of verifying that a) the user group is active, and b) a speaking spot has been secured. 
 
 1. **What do I need to do to join? Get a free gift? How do I sign up?**
 
     The first 250 speakers who secure a speaking slot in one of the Meetup Pro Networks below will be eligible for a speaker gift and stickers to hand out at their event.
 
-    To be eligible, please fill out the form at: https://aka.ms/registerSeasonofAI. Be sure to include the link to your scheduled Meetup event link available and that you are listed as the speaker.
+    To be eligible, please fill out the form at: https://aka.ms/registerSeasonofAI. Be sure to include the link to your scheduled Microsoft AI event link available and that you are listed as the speaker.
 
     The free gift offer ends on June 30<sup>th</sup> at 9 am Pacific Daylight Time (GMT-8), or while supplies last (whichever comes first).
 
-    Meetup user group talks to occur between May 24 and August 31, 2024.
+    Schedule your Microsoft AI talk to occur between May 24 and August 31, 2024.
 
 1. **How do I make sure I'm listed as the Speaker in my Season of AI Meetup event?**
 
-    Ask the user group leader to check the "This event has a speaker" box when creating or editing the event in Meetup. They should add the speaker's name, bio, and a photo (optional). 
+    Ask the user group leader to check the "This event has a speaker" box when creating or editing the event in Meetup. They should add the speaker's name, bio, and a photo. 
 
 1. **I’m a speaker at a Microsoft Reactor and other Season of AI events are scheduled here, can I get a free gift?**
 
-    Yes, as long as you are a) listed as a speaker in the Microsoft Reactor Meetup ([Microsoft Reactor | Meetup Pro),](https://www.meetup.com/pro/microsoft-reactor/) and b) the topic on Microsoft AI products and services.  Reminder that speaker gifts are limited to one per speaker.
+    Yes, as long as you are a) listed as a speaker in the Microsoft Reactor and b) the topic on Microsoft AI products and services.  Reminder that speaker gifts are limited to one per speaker.
 
 1. **When does community pilot start?**
 
@@ -43,7 +32,7 @@
 
 1. **When can I sign up for the community pilot?**
 
-    Speakers can work with Meetup user group leaders to schedule their event. When the speaker has their event link and they are listed as speaker they can complete the form at: https://aka.ms/registerSeasonofAI
+    Speakers can work with user group/program leaders to schedule their event. When the speaker has their event link and they are listed as speaker they can complete the form at: https://aka.ms/registerSeasonofAI
 
 1. **What are the key dates?**
 
@@ -81,13 +70,13 @@
 
     Any gift returned as non-deliverable will not be re-sent. Please ensure your address is correct in the fulfillment site.
 
-1. **I don’t see any Microsoft AI content in the GitHub repo. When will it be available?**
+1. **Is Microsoft AI content available on the GitHub repo?**
 
-    Microsoft AI content will be available in early May, before Microsoft Build (May 21 to 24). Additional content may be added after Build, so check back regularly for new content and updates. The talks we're offering (so far) will cover "Generative AI for .NET Developers" and "Introduction to Azure AI Studio," of which Azure OpenAI will be a component.
+   Yes, topics cover "Generative AI for .NET Developers" and "Introduction to Azure AI Studio," of which Azure OpenAI will be a component.
 
 1. **Where do I get the content for my talk?**
 
-    You can find Microsoft AI, such as Azure Open AI, curated content in this GitHub repo. (If you don't see any content yet, it will be added soon!)
+    You can find Microsoft AI, such as Azure Open AI, curated content in this GitHub repo. 
 
 1. **What is the content format?**
 
@@ -101,7 +90,7 @@
 
     Yes, you can raffle the free speaker gifts if you wish. Or you can feel free to keep them for yourself!
 
-1. **Can I still use the Microsoft AI content if my user group is not part of one of the Meetup Pro Networks?**
+1. **Can I still use the Microsoft AI content if my user group or program is not part of one of the Meetup Pro Networks?**
 
     Yes! We encourage you to use Microsoft AI content-in-a-box to help you be successful. You just won’t be eligible for the free gift offer.
 
