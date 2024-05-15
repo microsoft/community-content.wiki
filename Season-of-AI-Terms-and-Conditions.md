@@ -17,7 +17,7 @@ To the extent allowed by law, by entering you agree to release and hold harmless
 
 To be eligible for the free gift offer, registrants must do the following:
 1.  Your event must be scheduled between May 24 and August 31, 2024.
-2.  Provide link below to the scheduled Microsoft AI Meetup event.
+2.  Provide link below to the scheduled Microsoft AI event.
 3.  Ensure your name is listed as a Speaker.
 4. Participating user groups/programs include: User groups in the Microsoft supported Meetup Pro Network, active groups on the Meetup platform, Microsoft Reactor, Global AI Community, Microsoft Gold Student Ambassador, India Azure Developer Community.
 
