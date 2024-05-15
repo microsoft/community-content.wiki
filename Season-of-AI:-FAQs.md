@@ -6,7 +6,8 @@
 
     Any speaker who has scheduled a Microsoft AI event in the participating user groups and programs. These include - User groups in the Microsoft supported Meetup Pro Network, active groups on the Meetup platform, Microsoft Reactor, Global AI Community, Microsoft Gold Student Ambassador, India Azure Developer Community.
 
-    The first 250 eligible speakers will receive the free gift offer. The free gift offer ends on June 30<sup>th</sup> at 9 am Pacific Daylight Time (GMT-8), or while supplies last (whichever comes first).
+    The first 250 eligible speakers will receive the free gift offer.
+The free gift offer ends on June 30<sup>th</sup> at 9 am Pacific Daylight Time (GMT-8), or while supplies last (whichever comes first).
 
 1. **What do I need to do to join? Get a free gift? How do I sign up?**
 
