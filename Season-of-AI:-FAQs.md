@@ -11,7 +11,7 @@ The free gift offer ends on June 30<sup>th</sup> at 9 am Pacific Daylight Time (
 
 1. **What do I need to do to join? Get a free gift? How do I sign up?**
 
-    The first 250 speakers who secure a speaking slot in one of the Meetup Pro Networks below will be eligible for a speaker gift and stickers to hand out at their event.
+    The first 250 speakers who secure a speaking slot will be eligible for a speaker gift and stickers to hand out at their event.
 
     To be eligible, please fill out the form at: https://aka.ms/registerSeasonofAI. Be sure to include the link to your scheduled Microsoft AI event link available and that you are listed as the speaker.
 
@@ -46,6 +46,9 @@ The free gift offer ends on June 30<sup>th</sup> at 9 am Pacific Daylight Time (
     The first 250 eligible speakers will receive the free gift offer. The free gift includes a speaker gift (socks, notebook, and crossbody bag) and 100 stickers for your event attendees.
 
     Limit one free gift offer per speaker/user group.
+
+1.**Am I expected to pay for shipping or any delivery fees for my free gift?**
+No, please REFUSE delivery and email [Azure-tech-Group@microsoft.com](mailto:Azure-tech-Group@microsoft.com) alias. 
 
 1. **When can I expect my free gift?**
 
