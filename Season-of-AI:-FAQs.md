@@ -47,7 +47,7 @@ The free gift offer ends on June 30<sup>th</sup> at 9 am Pacific Daylight Time (
 
     Limit one free gift offer per speaker/user group.
 
-1.**Am I expected to pay for shipping or any delivery fees for my free gift?**
+1. **Am I expected to pay for shipping or any delivery fees for my free gift?**
 No, please REFUSE delivery and email [Azure-tech-Group@microsoft.com](mailto:Azure-tech-Group@microsoft.com) alias. 
 
 1. **When can I expect my free gift?**
