@@ -2,6 +2,9 @@
 
 ### Season of AI: Microsoft Community Pilot
 
+1. **Am I expected to pay for shipping or any delivery fees for my free gift?**
+No, please REFUSE delivery and email [Azure-tech-Group@microsoft.com](mailto:Azure-tech-Group@microsoft.com) alias. 
+
 1. **Who can participate?**
 
     Any speaker who has scheduled a Microsoft AI event in the participating user groups and programs. These include - User groups in the Microsoft supported Meetup Pro Network, active groups on the Meetup platform, Microsoft Reactor, Global AI Community, Microsoft Gold Student Ambassador, India Azure Developer Community.
@@ -46,9 +49,6 @@ The free gift offer ends on June 30<sup>th</sup> at 9 am Pacific Daylight Time (
     The first 250 eligible speakers will receive the free gift offer. The free gift includes a speaker gift (socks, notebook, and crossbody bag) and 100 stickers for your event attendees.
 
     Limit one free gift offer per speaker/user group.
-
-1. **Am I expected to pay for shipping or any delivery fees for my free gift?**
-No, please REFUSE delivery and email [Azure-tech-Group@microsoft.com](mailto:Azure-tech-Group@microsoft.com) alias. 
 
 1. **When can I expect my free gift?**
 
