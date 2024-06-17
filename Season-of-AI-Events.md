@@ -3,6 +3,9 @@
 Page is updated weekly with new confirmed events.
 
 | Event                                                                                                                                                                                | Date                      | Group City               | Group Country  | Group State |
+
+
+
 | [Season of AI: Azure AI Document intelligence](https://mvp.microsoft.com/en-US/events/36146)                                                                                                                                                                                                            | Tuesday, June 18, 2024     | Kerugoya                 | Kenya                              |    |
 ---------------------|------------------------------------|----|
 | [Use Azure OpenAI in Power Platform via Custom Connector, REST API #MVPConnect](https://www.meetup.com/microsoft-reactor-bengaluru/events/300653619/)                                                                                                                                                   | Tuesday, June 18, 2024     | Bangaluru                | India                              |    |
