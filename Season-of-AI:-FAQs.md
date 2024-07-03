@@ -3,7 +3,7 @@
 ### Season of AI: Microsoft Community Pilot
 
 1. **Can I still get a free gift?** 
-No, we are past the June 30, 2024 deadline and we had over 250 speakers register for a free gift. 
+The opportunity for the free gift offer ended June 30th. 
 
 1. **Am I expected to pay for shipping or any delivery fees for my free gift?**
 No, please REFUSE delivery and email [Azure-tech-Group@microsoft.com](mailto:Azure-tech-Group@microsoft.com) alias. 
