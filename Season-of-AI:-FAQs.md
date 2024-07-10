@@ -2,7 +2,7 @@
 
 ### Season of AI: Microsoft Community Pilot
 
-1. **I'm a speaker who was notified that I could receive free gift, when do I need to take action?
+1. **I'm a speaker who was notified that I could receive free gift, when do I need to take action?**
 Please take the next step no later than Friday, July 12th. 
 
 1. **Can I still get a free gift?** 
