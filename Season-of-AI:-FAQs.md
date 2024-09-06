@@ -2,18 +2,12 @@
 
 ### Season of AI: Microsoft Community Pilot
 
-1. **Can I still get a free gift?** 
-The opportunity for the free gift offer ended June 30th. 
-
-1. **Am I expected to pay for shipping or any delivery fees for my free gift?**
-No, please REFUSE delivery and email [Azure-tech-Group@microsoft.com](mailto:Azure-tech-Group@microsoft.com) alias. 
-
 1. **Who can participate?**
 
-    Any speaker who has scheduled a Microsoft AI event in the participating user groups and programs. These include - User groups in the Microsoft supported Meetup Pro Network, active groups on the Meetup platform, Microsoft Reactor, Global AI Community, Microsoft Gold Student Ambassador, India Azure Developer Community.
+    Any speaker who has scheduled a Microsoft AI event in the participating user groups and programs. These include - User groups in the Microsoft supported Meetup Pro Network, active groups on the Meetup platform, Microsoft Reactor, Global AI Community, Microsoft Gold Student Ambassador, GitHub Campus Experts, India Azure Developer Community.
 
-    The first 250 eligible speakers will receive the free gift offer.
-The free gift offer ends on June 30<sup>th</sup> at 9 am Pacific Daylight Time (GMT-8), or while supplies last (whichever comes first).
+    The first 210 eligible speakers will receive the free gift offer.
+The free gift offer ends on December 20 <sup>th</sup> at 9 am Pacific Daylight Time (GMT-8), or while supplies last (whichever comes first).
 
 1. **What do I need to do to join? Get a free gift? How do I sign up?**
 
@@ -21,13 +15,13 @@ The free gift offer ends on June 30<sup>th</sup> at 9 am Pacific Daylight Time (
 
     To be eligible, please fill out the form at: https://aka.ms/registerSeasonofAI. Be sure to include the link to your scheduled Microsoft AI event link available and that you are listed as the speaker.
 
-    The free gift offer ends on June 30<sup>th</sup> at 9 am Pacific Daylight Time (GMT-8), or while supplies last (whichever comes first).
+    The free gift offer ends on December 20<sup>th</sup> at 9 am Pacific Daylight Time (GMT-8), or while supplies last (whichever comes first).
 
-    Schedule your Microsoft AI talk to occur between May 24 and August 31, 2024.
+    Schedule your Microsoft AI talk to occur between October 1 and December 31, 2024.
 
 1. **How do I make sure I'm listed as the Speaker in my Season of AI Meetup event?**
 
-    Ask the user group leader to check the "This event has a speaker" box when creating or editing the event in Meetup. They should add the speaker's name, bio, and a photo. 
+    Add speaker's name, bio, and photo to event description or speaker section. 
 
 1. **I’m a speaker at a Microsoft Reactor and other Season of AI events are scheduled here, can I get a free gift?**
 
@@ -35,7 +29,7 @@ The free gift offer ends on June 30<sup>th</sup> at 9 am Pacific Daylight Time (
 
 1. **When does community pilot start?**
 
-    The Microsoft AI community pilot starts the week of April 8<sup>th</sup>
+    The Microsoft AI community pilot starts mid-September<sup>th</sup>
 
 1. **When can I sign up for the community pilot?**
 
@@ -43,19 +37,19 @@ The free gift offer ends on June 30<sup>th</sup> at 9 am Pacific Daylight Time (
 
 1. **What are the key dates?**
 
-    The free gift offer ends on June 30<sup>th</sup> at 9 am Pacific Daylight Time (GMT-8), or while supplies last (whichever comes first).
+    The free gift offer ends on December 20<sup>th</sup> at 9 am Pacific Daylight Time (GMT-8), or while supplies last (whichever comes first).
 
-    All Microsoft Azure Open AI Meetup events must take place after Microsoft Build (May 21-23) from May 24 to August 31, 2024
+    All events must take place from October 1 to December 31, 2024
 
 1. **What’s the free gift?**
 
-    The first 250 eligible speakers will receive the free gift offer. The free gift includes a speaker gift (socks, notebook, and crossbody bag) and 100 stickers for your event attendees.
+    The first 150 eligible speakers will receive the free gift offer. The free gift includes a speaker gift (tech organizer, ring light, and socks) and 100 stickers (Azure and Copilot) for your event attendees.
 
     Limit one free gift offer per speaker/user group.
 
 1. **When can I expect my free gift?**
 
-    Free gifts will begin shipping in early May. Please expect your gift to arrive in 6-8 weeks (hopefully sooner!).
+    Free gifts will begin shipping in early October. Please expect your gift to arrive in 6-8 weeks (hopefully sooner!).
 
 1. **How will I know if I am selected?**
 
@@ -79,11 +73,15 @@ The free gift offer ends on June 30<sup>th</sup> at 9 am Pacific Daylight Time (
 
 1. **Is Microsoft AI content available on the GitHub repo?**
 
-   Yes, topics cover "Generative AI for .NET Developers" and "Introduction to Azure AI Studio," of which Azure OpenAI will be a component.
+   Yes, topics cover "Prompt Crafting Techniques for GitHub Copilot (VS Code, JavaScript), Build Your Own Copilot Using Teams AI Library and .NET (M365, .NET, Microsoft Copilot), GitHub Copilot Adventures (VS Code, JavaScript)" of which Copilot will be a component.
+
+1. **Am I expected to pay for shipping or any delivery fees for my free gift?**
+ 
+No, please REFUSE delivery and email [Azure-tech-Group@microsoft.com](mailto:Azure-tech-Group@microsoft.com) alias.
 
 1. **Where do I get the content for my talk?**
 
-    You can find Microsoft AI, such as Azure Open AI, curated content in this GitHub repo. 
+    You can find Microsoft AI - Copilots curated content in this GitHub repo, "Season 2." 
 
 1. **What is the content format?**
 
@@ -97,13 +95,9 @@ The free gift offer ends on June 30<sup>th</sup> at 9 am Pacific Daylight Time (
 
     Yes, you can raffle the free speaker gifts if you wish. Or you can feel free to keep them for yourself!
 
-1. **Can I still use the Microsoft AI content if my user group or program is not part of one of the Meetup Pro Networks?**
+1. **Can I still use the Microsoft Season of AI - Copilots content if my user group or program is not part of one of the Meetup Pro Networks?**
 
     Yes! We encourage you to use Microsoft AI content-in-a-box to help you be successful. You just won’t be eligible for the free gift offer.
-
-1. **It looks like the free offer is closed. Will there be similar offers in the future?**
-
-    The "Season of AI" is a pilot and if successful, we want to do more offers like this in the future.
 
 1. **Will speakers and participants have access to Microsoft's AI services?**
 
