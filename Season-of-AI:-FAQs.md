@@ -11,7 +11,7 @@ The free gift offer ends on December 20 at 9AM Pacific Standard Time (GMT-8), or
 
 1. **What do I need to do to join? Get a free gift? How do I sign up?**
 
-    The first 250 speakers who secure a speaking slot will be eligible for a speaker gift and stickers to hand out at their event.
+    The first 150 speakers who secure a speaking slot will be eligible for a speaker gift and stickers to hand out at their event.
 
     To be eligible, please fill out the form at: https://aka.ms/registerSeasonofAI. Be sure to include the link to your scheduled Microsoft AI event link available and that you are listed as the speaker.
 
