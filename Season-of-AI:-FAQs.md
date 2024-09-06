@@ -77,11 +77,11 @@ The free gift offer ends on December 20 at 9AM Pacific Standard Time (GMT-8), or
 
 1. **Am I expected to pay for shipping or any delivery fees for my free gift?**
  
-No, please REFUSE delivery and email [Azure-tech-Group@microsoft.com](mailto:Azure-tech-Group@microsoft.com) alias.
+  No, please REFUSE delivery and email [Azure-tech-Group@microsoft.com](mailto:Azure-tech-Group@microsoft.com) alias.
 
 1. **Where do I get the content for my talk?**
 
-    You can find Microsoft AI - Copilots curated content in this GitHub repo, "Season 2." 
+    You can find Microsoft AI - Season 2 Copilots curated content in this GitHub repo.
 
 1. **What is the content format?**
 
