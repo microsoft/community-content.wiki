@@ -1,6 +1,6 @@
 # FAQ
 
-### Season of AI: Microsoft Community Pilot
+### Microsoft Season of AI - Season 2 - Copilots
 
 1. **Who can participate?**
 
