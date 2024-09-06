@@ -37,7 +37,7 @@ The free gift offer ends on December 20 at 9AM Pacific Standard Time (GMT-8), or
 
 1. **What are the key dates?**
 
-    The free gift offer ends on December 20<sup>th</sup> at 9 am Pacific Daylight Time (GMT-8), or while supplies last (whichever comes first).
+    The free gift offer ends on December 20 at 9AM Pacific Standard Time (GMT-8), or while supplies last (whichever comes first).
 
     All events must take place from October 1 to December 31, 2024
 
