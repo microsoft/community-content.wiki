@@ -29,7 +29,7 @@ The free gift offer ends on December 20 at 9AM Pacific Standard Time (GMT-8), or
 
 1. **When does community pilot start?**
 
-    The Microsoft AI community pilot starts mid-September<sup>th</sup>
+    The Microsoft Season of AI - Season 2 - Copilots starts mid-September.
 
 1. **When can I sign up for the community pilot?**
 
