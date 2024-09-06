@@ -7,7 +7,7 @@
     Any speaker who has scheduled a Microsoft AI event in the participating user groups and programs. These include - User groups in the Microsoft supported Meetup Pro Network, active groups on the Meetup platform, Microsoft Reactor, Global AI Community, Microsoft Gold Student Ambassador, GitHub Campus Experts, India Azure Developer Community.
 
     The first 150 eligible speakers will receive the free gift offer.
-The free gift offer ends on December 20 <sup>th</sup> at 9 am Pacific Daylight Time (GMT-8), or while supplies last (whichever comes first).
+The free gift offer ends on December 20 at 9AM Pacific Standard Time (GMT-8), or while supplies last (whichever comes first).
 
 1. **What do I need to do to join? Get a free gift? How do I sign up?**
 
@@ -15,7 +15,7 @@ The free gift offer ends on December 20 <sup>th</sup> at 9 am Pacific Daylight T
 
     To be eligible, please fill out the form at: https://aka.ms/registerSeasonofAI. Be sure to include the link to your scheduled Microsoft AI event link available and that you are listed as the speaker.
 
-    The free gift offer ends on December 20<sup>th</sup> at 9 am Pacific Daylight Time (GMT-8), or while supplies last (whichever comes first).
+    The free gift offer ends on December 20 at 9AM Pacific Standard Time (GMT-8), or while supplies last (whichever comes first).
 
     Schedule your Microsoft AI talk to occur between October 1 and December 31, 2024.
 
