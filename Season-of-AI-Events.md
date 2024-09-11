@@ -1,7 +1,7 @@
 ### Find "Season of AI" events happening in your area. Use "Ctrl+F" in your browser to quickly search for your country, state, or city. 
 
 Page is updated weekly with new confirmed events.
-
+<!--
 | Event                                                                                                                                                                                                                                                                                                   | Date                       | Group City               | Group Country                      | Group State |
 |---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|----------------------------|--------------------------|------------------------------------|-------------|
 | [Season of AI](https://www.meetup.com/louisville-dotnet/events/300491256/ )                                                                                                                                                                                                                             | Thursday, August 22, 2024  | Louisville               | USA                                | KY |
@@ -279,3 +279,4 @@ Page is updated weekly with new confirmed events.
 | [Season of AI](https://events.teams.microsoft.com/event/3373e765-d61e-45ac-940f-4c705b56712d@9ae7edd0-94c2-48e3-be98-05617aaecaa0)                                                                                                                                                                      | Saturday, August 17, 2024  | online                   | Nigeria                            |    |
 | [Developing AI Solutions for Energy Management](https://reskilll.com/event/energyai)                                                                                                                                                                                                                    | Sunday, August 18, 2024    | online                   | India                              |    |
 | [Azure OpenAI: Data-Driven AI Innovations by Alpa Buddhabhatti - Online](https://www.meetup.com/microsoft-data-and-ai-south-florida-user-group/events/300540557/)                                                                                                                                       | Tuesday, August 20, 2024   | Fort Lauderdale          | USA                                | FL |
+-->
