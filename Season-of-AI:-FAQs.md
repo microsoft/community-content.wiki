@@ -1,6 +1,6 @@
 # FAQ
 
-### Microsoft Season of AI - Season 2 - Copilots
+### Microsoft Season of AI - Copilots
 
 1. **Who can participate?**
 
@@ -95,7 +95,7 @@ The free gift offer ends on December 20 at 9AM Pacific Standard Time (GMT-8), or
 
     Yes, you can raffle the free speaker gifts if you wish. Or you can feel free to keep them for yourself!
 
-1. **Can I still use the Microsoft Season of AI - Season 2 - Copilots content if my user group or program is not part of one of the Meetup Pro Networks?**
+1. **Can I still use the Microsoft Season of AI - Copilots content if my user group or program is not part of one of the Meetup Pro Networks?**
 
     Yes! We encourage you to use Microsoft AI content-in-a-box to help you be successful. You just won’t be eligible for the free gift offer.
 
