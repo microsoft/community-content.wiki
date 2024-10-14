@@ -3,7 +3,9 @@
 ### Microsoft Season of AI - Copilots
 
 1. **Can I still get a free gift?** 
-We've been overwhelmed by your enthusiasm and have **reached the limit of our free gifts**. Thank you for your amazing response! While we can’t offer any more gifts at this time, we can still promote your event if you fill out the registration form, https://aka.ms/registerSeasonofAI. When you provide your Season of AI URL link with your name listed as speaker, we will post your events on the events site: https://aka.ms/EventsSeasonofAI. 
+We've been overwhelmed by your enthusiasm and have **reached the limit of our free gifts**. Thank you for your amazing response! 
+
+     While we can’t offer any more gifts at this time, we can still promote your event if you fill out the registration form, https://aka.ms/registerSeasonofAI. When you provide your Season of AI URL link with your name listed as speaker, we will post your events on the events site: https://aka.ms/EventsSeasonofAI. 
 
 1. **Who can participate?**
 
