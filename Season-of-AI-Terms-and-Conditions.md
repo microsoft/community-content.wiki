@@ -2,7 +2,7 @@
 
 **1. Terms and conditions**
 
-Offer good worldwide to eligible Microsoft AI speakers.  Offer good only to the first 200to qualify.  Limit one gift per speaker/user group.  This offer is non-transferable and cannot be combined with any other offer.  This offer ends on March 14, 2025 or while supplies last, and is not redeemable for cash.  Taxes, if any, are the sole responsibility of the recipient.  Any gift returned as non-deliverable will not be re-sent. Please allow 6 - 8 weeks for shipment of your gift. Microsoft reserves the right to cancel, change, or suspend this offer at any time without notice.
+Offer good worldwide to eligible Microsoft AI speakers.  Offer good only to the first 200 to qualify.  Limit one gift per speaker/user group.  This offer is non-transferable and cannot be combined with any other offer.  This offer ends on March 14, 2025 or while supplies last, and is not redeemable for cash.  Taxes, if any, are the sole responsibility of the recipient.  Any gift returned as non-deliverable will not be re-sent. Please allow 6 - 8 weeks for shipment of your gift. Microsoft reserves the right to cancel, change, or suspend this offer at any time without notice.
 
 **2. Eligibility**
 
