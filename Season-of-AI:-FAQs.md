@@ -1,11 +1,6 @@
 # FAQ
 
-### Microsoft Season of AI - Copilots
-
-1. **Can I still get a free gift?** 
-We've been overwhelmed by your enthusiasm and have **reached the limit of our free gifts**. Thank you for your amazing response! 
-
-     While we can’t offer any more gifts at this time, we can still promote your event if you fill out the registration form, https://aka.ms/registerSeasonofAI. When you provide your Season of AI URL link with your name listed as speaker, we will post your events on the events site: https://aka.ms/EventsSeasonofAI. 
+### Microsoft Season of AI 
 
 1. **Who can participate?**
 
@@ -13,7 +8,7 @@ We've been overwhelmed by your enthusiasm and have **reached the limit of our fr
 
 1. **What do I need to do to join? How do I sign up?**
 
-    To be eligible, please fill out the form at: https://aka.ms/registerSeasonofAI. Be sure to include the link to your scheduled Microsoft AI event link available and that you are listed as the speaker. Schedule your Microsoft AI talk to occur between October 1 and December 31, 2024.
+    To be eligible, please fill out the form at: https://aka.ms/registerSeasonofAI. Be sure to include the link to your scheduled Microsoft AI event link available and that you are listed as the speaker. Schedule your Microsoft AI talk to occur between January 1 and March 31, 2025.
 
 1. **How do I make sure I'm listed as the Speaker in my Season of AI Meetup event?**
 
@@ -25,7 +20,7 @@ We've been overwhelmed by your enthusiasm and have **reached the limit of our fr
 
 1. **When does community pilot start?**
 
-    The Microsoft Season of AI - Season 2 - Copilots starts mid-September.
+    The Microsoft Season of AI - Season 3 - Best of AI @ Ignite starts mid-December.
 
 1. **When can I sign up for the community pilot?**
 
@@ -33,17 +28,18 @@ We've been overwhelmed by your enthusiasm and have **reached the limit of our fr
 
 1. **What are the key dates?**
 
-    All events must take place from October 1 to December 31, 2024
+    All events must take place from January 1 to March 31, 2025. 
+The free gift offer ends on March 14, 2025 at 9 AM Pacific or while supplies last (whichever comes first).
 
 1. **What’s the free gift?**
 
-    The first 150 eligible speakers will receive the free gift offer. The free gift includes a speaker gift (tech organizer, ring light, and socks) and 100 stickers (Azure and Copilot) for your event attendees.
+    The first 200 eligible speakers will receive the free gift offer. We will offer 100 gift sets for in person events and 100 gift sets for virtual events. The gift set for in person events includes a speaker gift (socks and travel charger) and 100 stickers for your attendees. The gift set for virtual events will include tech organizer and a few stickers. 
 
     Limit one free gift offer per speaker/user group.
 
 1. **When can I expect my free gift?**
 
-    Free gifts will begin shipping in early October. Please expect your gift to arrive in 6-8 weeks (hopefully sooner!).
+    Free gifts will begin shipping in January. Please expect your gift to arrive in 6-8 weeks (hopefully sooner!).
 
 1. **How will I know if I am selected?**
 
@@ -55,9 +51,9 @@ We've been overwhelmed by your enthusiasm and have **reached the limit of our fr
 
 1. **How do I get my free gift?**
 
-    Once you are notified that you are eligible, we will send you a code via email you via [Azure-tech-Group@microsoft.com](mailto:Azure-tech-Group@microsoft.com) alias.
+    Once you are notified that you are eligible, we will send you details via email you via [Azure-tech-Group@microsoft.com](mailto:Azure-tech-Group@microsoft.com) alias.
 
-    The email will include a link to the gift fulfillment website and the code.
+    The email will include a link to the gift fulfillment website. Make sure to use the same email address 
 
     Once you provide shipping information, it will take approximately up to 8 weeks to be delivered.
 
@@ -67,7 +63,7 @@ We've been overwhelmed by your enthusiasm and have **reached the limit of our fr
 
 1. **Is Microsoft AI content available on the GitHub repo?**
 
-   Yes, topics cover "Prompt Crafting Techniques for GitHub Copilot (VS Code, JavaScript), Build Your Own Copilot Using Teams AI Library and .NET (M365, .NET, Microsoft Copilot), GitHub Copilot Adventures (VS Code, JavaScript)" of which Copilot will be a component.
+   Yes, topics check out the 9 talks from Ignite. 
 
 1. **Am I expected to pay for shipping or any delivery fees for my free gift?**
  
@@ -75,7 +71,7 @@ We've been overwhelmed by your enthusiasm and have **reached the limit of our fr
 
 1. **Where do I get the content for my talk?**
 
-    You can find Microsoft AI - Season 2 - Copilots curated content in this GitHub repo.
+    You can find Microsoft AI - Season 3 - Best of AI @ Ignite curated content in this GitHub repo.
 
 1. **What is the content format?**
 
@@ -83,15 +79,15 @@ We've been overwhelmed by your enthusiasm and have **reached the limit of our fr
 
 1. **What happens after my talk?**
 
-    Please encourage attendees to take the short, post-event survey via a QR code. The survey QR code will be included in the presentation materials and emailed to you via [Azure-tech-Group@microsoft.com](mailto:Azure-tech-Group@microsoft.com) alias.
+    Please encourage attendees to take the short, post-event survey via a QR code or https://aka.ms/AttendeesurveySeasonofAI. The survey QR code will be included in the presentation materials and emailed to you via [Azure-tech-Group@microsoft.com](mailto:Azure-tech-Group@microsoft.com) alias.
 
 1. **Can I raffle off my speaker gifts to the people attending?**
 
     Yes, you can raffle the free speaker gifts if you wish. Or you can feel free to keep them for yourself!
 
-1. **Can I still use the Microsoft Season of AI - Copilots content if my user group or program is not part of one of the Meetup Pro Networks?**
+1. **Can I still use the Microsoft Season of AI - Best of AI @ Ignite content if my user group or program is not part of one of the Meetup Pro Networks?**
 
-    Yes! We encourage you to use Microsoft AI content-in-a-box to help you be successful. You just won’t be eligible for the free gift offer.
+    Yes! We encourage you to use Microsoft AI content-in-a-box to help you be successful. 
 
 1. **Will speakers and participants have access to Microsoft's AI services?**
 
