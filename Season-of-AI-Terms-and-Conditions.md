@@ -17,15 +17,15 @@ To the extent allowed by law, by entering you agree to release and hold harmless
 
 To be eligible for the free gift offer, registrants must do the following:
 1.  Your event must be scheduled between January 1 and March 31, 2025.
-2.  Provide link below to the scheduled Microsoft AI event.
+2.  Provide link for your scheduled Microsoft AI event.
 3.  Ensure your name is listed as a Speaker.
 4. Participating user groups/programs include: User groups in the Microsoft supported Meetup Pro Network, active groups on the Meetup platform, Microsoft Reactor, Global AI Community, GitHub Community Leaders, Microsoft Gold Student Ambassador, GitHub Campus Experts, India Azure Developer Community.
 
-Program participation closes on March 14, 205 at 9 AM Pacific Daylight Time (GMT – 8).
+Program participation closes on March 14, 2025 at 9 AM Pacific Standard Time (GMT – 8).
 
 **5. Selection**
 
-Pending confirmation of eligibility, up to 200 potential free gift offer winners (100 for in person events, 100 for virtual events) will be selected by Microsoft or their Agent from among all eligible entries received on or before March 31, 2025 at 9 AM Pacific Daylight Time (GMT – 8). 
+Pending confirmation of eligibility, up to 200 potential free gift offer winners (100 for in person events, 100 for virtual events) will be selected by Microsoft or their Agent from among all eligible entries received on or before March 31, 2025 at 9 AM Pacific Standard Time (GMT – 8). 
 
 **6. Free Gift Offer**
 
