@@ -1,7 +1,8 @@
-Find Season of AI events happening in your area. Use "Ctrl+F" in your browser to quickly search for your country, state, or city. 
-## Events for Season of AI - Season 3 - Best of AI @ Ignite 
+Find Season of AI events happening in your area. Use "Ctrl+F" in your browser to quickly search for your country, state, or city. Page is updated weekly with new confirmed events.
 
-Page is updated weekly with new confirmed events.
+## Events for Season of AI - Season 3 - Best of AI @ Ignite 
+Coming soon
+
 ## Events Season of AI - Season 2 - Copilots
 
 | Event                                                                                                                                                                                                       | Date                         | Group City                 | Group Country          | Group State |
