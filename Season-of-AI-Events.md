@@ -87,5 +87,4 @@ Find Season of AI events happening in your area. Use "Ctrl+F" in your browser to
 | [Global AI Bootcamp - Mexico City](https://globalai.community/chapters/mexico-city/events/global-ai-bootcamp-mexico-city/) | Wednesday, March 26, 2025 | In person | Mexico City | Mexico City | Mexico |
 | [Season of AI: Easier cloud deployment with GitHub Copilot for Azure](https://mvp.microsoft.com/en-US/events/46219) | Thursday, March 27, 2025 | In person | Machakos |   | Kenya |
 | [Exploring the Best of Microsoft AI @ Ignite – Season of AI (Season 3)](https://new.express.adobe.com/webpage/8mRWu1YSiV73P) | Friday, March 28, 2025 | In person | Udaipur  | Rajasthan  | India |
-| [Season of AI 3](https://mvp.microsoft.com/en-US/events/47925) | Sunday, March 30, 2025 | Virtual |  |  | India |
-                                                                                                                      
+| [Season of AI 3](https://mvp.microsoft.com/en-US/events/47925) | Sunday, March 30, 2025 | Virtual |  |  | India |                                                                                                                                                                                                    
