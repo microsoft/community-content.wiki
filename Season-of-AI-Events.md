@@ -41,8 +41,12 @@ Find Season of AI events happening in your area. Use "Ctrl+F" in your browser to
 | [JHB MS Developer User Group February Meetup 2025](https://www.meetup.com/johannesburg-ms-dev-user-group/events/304436592/?utm_medium=referral&utm_campaign=share-btn_savedevents_share_modal&utm_source=link) | Tuesday, February 11, 2025 | In person | Johannesburg | Gauteng | South Africa |
 | [Global AI: Best of AI @ Ignite 2024 from M365 Perspective](https://www.meetup.com/de-DE/global-ai-bochum/events/305115024) | Tuesday, February 11, 2025 | In person | Bochum |  | Germany |
 | [Global AI: Best of AI @ Ignite 2024 from M365 Perspective](https://meetu.ps/e/NJYnC/KvCQn/i) | Tuesday, February 11, 2025 | In person | Bochum |  | Germany |
+| [Season of AI - Best of Ignite 2024: Intro to Azure AI Foundry](https://www.meetup.com/cttdnug/events/305898660/) | Tuesday, February 11, 2025 | Virtual |  |  | Canada |
+| [Building Your Own Copilot With Sam!](https://www.meetup.com/iowa-microsoft-azure-user-group/events/305670672/) | Tuesday, February 11, 2025 | Virtual |  |  | USA / Iowa |
+| [Global AI Munich meets Agents in Best of Ignite](https://www.meetup.com/global-ai-munich/events/305842760/) | Tuesday, February 11, 2025 | In person | Munich | Bavaria | Germany |
 | [Guide to Building your own Microsoft Co-Pilot Agents](https://mvp.microsoft.com/en-US/events/46211) | Wednesday, February 12, 2025 | In person | Lahore | Punjab | Pakistan |
 | [Getting Started with o1 model in Azure](https://globalai.community/chapters/taoyuan/) | Wednesday, February 12, 2025 | In person | Taoyuan City |  | Taiwan |
+| [Fika Fast Talk - Trustworhty AI](https://mvp.microsoft.com/en-US/events/49465) | Wednesday, February 12, 2025 | In person | Gothenburg |  | Sweden |
 | [SEASON OF AI 3.0 ANDHRA PRADESH](https://mvp.microsoft.com/en-US/events/46208) | Thursday, February 13, 2025 | In person | Andhra Pradesh  | Visakhapatnam  | India  |
 | [Microsoft AI - Best of AI @ Ignite talks - Doug Finke and Peter Smulovics](https://www.meetup.com/nycpowershellmeetup/events/305140114) | Friday, February 14, 2025 | Virtual |  |  | United States |
 | [What's new with Copilot Studio and agents](https://community.dynamics.com/usergroups/eventdetails/?eventid=bf599fb6-16bf-ef11-8ee9-7c1e527e655d) | Friday, February 14, 2025 | Virtual |  |  | Canada |
@@ -55,6 +59,7 @@ Find Season of AI events happening in your area. Use "Ctrl+F" in your browser to
 | [Microsoft Season Ai 3.0](https://mvp.microsoft.com/en-US/events/47978) | Wednesday, February 19, 2025 | Virtual |  |  | India |
 | [Copilot Mastermind - Let's get hands-on with SharePoint Copilot Agents](https://events.teams.microsoft.com/event/33e9db28-5c6f-4338-b5dd-9dda4d10bfd9@49c52174-7fcf-476c-b8fa-2a5e99d53c47) | Wednesday, February 19, 2025 | Virtual |  |  | Australia  |
 | [Season of AI: Best of Ignite](https://www.meetup.com/louisville-dotnet/events/305016402) | Thursday, February 20, 2025 | In person | Louisville | KY | United States |
+| [Stoke on Tech: Intro to AI with .NET, OpenAI and Semantic Kernel](https://www.meetup.com/stoke-on-tech/events/305496131/) | Thursday, February 20, 2025 | In person | Stoke-on-Trent |  | United Kingdom |
 | [What's is and new with Copilot Studio and agents](https://www.meetup.com/egyptazurecommunity/events/305062392/?utm_medium=referral&utm_campaign=share-btn_savedevents_share_modal&utm_source=link) | Friday, February 21, 2025 | Virtual |  |  | Egypt |
 | [Microsoft AI Season 3.0: Exploring the Future of AI and Copilots](https://mvp.microsoft.com/en-US/events/46209) | Saturday, February 22, 2025 | Virtual |  |  | India |
 | [Coding the Future of AI -Season of AI  ](https://events.teams.microsoft.com/event/80800609-ea5f-425b-aa9e-5ce4871ce53d@84c31ca0-ac3b-4eae-ad11-519d80233e6f) | Sunday, February 23, 2025 | Virtual |  |  | Sri Lanka |
@@ -68,18 +73,25 @@ Find Season of AI events happening in your area. Use "Ctrl+F" in your browser to
 | [Global AI Bootcamp Dhaka 2025 : Azure Custom Vision](https://www.meetup.com/the-ai-ml-community/events/305080998/) | Friday, March 7, 2025 | Virtual |  |  | Bangladesh |
 | [Microsoft AI Season 3.0: Exploring the Future of AI and Copilots](https://mvp.microsoft.com/en-US/events/47539) | Saturday, March 8, 2025 | In person | Gorakhpur | Uttar Pradesh | India |
 | [Microsoft AI Season 3.0: Exploring the Future of AI and Copilots](https://mvp.microsoft.com/en-US/events/47915) | Saturday, March 8, 2025 | Virtual |  |  | India |
+| [Global AI Bootcamp 2025 and Season of AI S03 ](https://globalai.community/chapters/shanghai/events/global-ai-bootcamp-2025/) | Saturday, March 8, 2025 | In person | Shanghai |  | China |
 | [Global AI Bootcamp 2025 [Goiânia]](https://www.meetup.com/override/events/305041468) | Tuesday, March 11, 2025 | In person | Goiânia | Goiás | Brazil |
+| [TeamsFI maaliskuu: Agentit ( Season of AI )](https://www.meetup.com/spugfi/events/304003711/) | Tuesday, March 11, 2025 | Virtual |  |  | Finland |
 | [Season of AI: Build Your Own Agent with Microsoft Copilot Studio Demo Script](https://new.express.adobe.com/webpage/WMszafNecFk57) | Wednesday, March 12, 2025 | In person | Victoria | 3800 Finnerty Rd, Victoria, BC V8P5C2, Canada | Canada |
 | [Global AI Bootcamp 2025 - Milan](https://globalai.community/chapters/milan/events/global-ai-bootcamp-2025-milan/) | Wednesday, March 12, 2025 | In person | Reggio Emilia |   | Italy |
+| [A Guide to Building Tomorrow’s AI Solutions](https://developer.microsoft.com/en-us/reactor/events/25029/) | Wednesday, March 12, 2025 | Virtual |  |  | USA |
 | [AzureDay Poland 2025](https://azureday.pl/) | Thursday, March 13, 2025 | In person | Warsaw |  | Poland |
 | [Microsoft Season of AI - Best of AI @ Ignite 2024 (Season 3)](https://www.meetup.com/phinug/events/305836109/) | Thursday, March 13, 2025 | In person | Makati | Metro Manila | Philippines |
+| [Season Of Ai 3](https://mvp.microsoft.com/en-US/events/49332) | Thursday, March 13, 2025 | In person | Ghaziabad | Uttarpradesh | India |
 | [Season of AI Uottawa](https://mvp.microsoft.com/en-US/events/46031) | Friday, March 14, 2025 | In person | Ottawa | Ontario | Canada |
 | [Microsoft AI - Developers Guide to Building Your Own Agents](https://www.eventbrite.com/e/microsoft-ai-developers-guide-to-building-your-own-agents-tickets-1112945362539) | Saturday, March 15, 2025 | Virtual |  |  | India |
 | [Global AI Bootcamp 2025](https://www.meetup.com/power-platform-zaragoza/events/304782134/) | Saturday, March 15, 2025 | In person | Zaragoza |  | Spain |
 | [AI Empowering Work: Driving Future Innovation and Transformation](https://just-agi.com/event.html) | Saturday, March 15, 2025 | In person | Tokyo |   | Japan |
+| [AI Revolution: The Best of Microsoft AI @ Ignite](https://www.eventbrite.com/e/ai-revolution-the-best-of-microsoft-ai-ignite-tickets-1245013431689) | Monday, March 17, 2025 | In person | Amravati | Maharashtra | India |
+| [Season of AI 3 ](https://mvp.microsoft.com/en-US/events/49330) | Tuesday, March 18, 2025 | In person | Ghaziabad | Uttar Pradesh | India |
 | [Season of Microsoft AI - Best of AI @ Ignite](https://www.meetup.com/northtorontoug/events/305096700/) | Thursday, March 20, 2025 | Virtual |  |  | Canada |
 | [Azure AI Foundry and the dev toolchain to infuse AI in all your apps: Season of AI](https://proximal-anger-7a1.notion.site/Azure-AI-Foundry-and-the-dev-toolchain-to-infuse-AI-in-all-your-apps-Season-of-AI-17d7da1514dd80ee8cb5e2af8567522e) | Thursday, March 20, 2025 | Virtual |  |  | India |
 | [AI Unleashed: Best of Microsoft Ignite 2025](https://www.eventbrite.com/e/ai-unleashed-best-of-microsoft-ignite-2025-tickets-1221936277299) | Thursday, March 20, 2025 | In person | Nagpur | Priyadarshani College of Engineering Nagpur | India |
+| [AI Unleashed: The Best of Microsoft AI @ Ignite & The Future of Innovation](https://www.eventbrite.com/e/1232192403649) | Thursday, March 20, 2025 | In person | Nagpur |  | India |
 | [Microsoft Season of AI - Best of AI @ Ignite 2024 (Season 3)](https://www.meetup.com/m365ahmedabad/events/305059314/) | Saturday, March 22, 2025 | In person | Ahmedabad | Gujarat | India |
 | [Best of AI at Ignite](https://tide-rainforest-a09.notion.site/Best-of-AI-at-Ignite-15f61dbc3b7c8030ba61ddd63737bdf7) | Monday, March 24, 2025 | In person | Delhi | Delhi | India |
 | [Season of AI: RAG for Better Results, Larger Scale, and Faster Answers](https://mvp.microsoft.com/en-US/events/46216) | Monday, March 24, 2025 | In person | Rawalpindi | Punjab | Pakistan |
@@ -87,4 +99,4 @@ Find Season of AI events happening in your area. Use "Ctrl+F" in your browser to
 | [Global AI Bootcamp - Mexico City](https://globalai.community/chapters/mexico-city/events/global-ai-bootcamp-mexico-city/) | Wednesday, March 26, 2025 | In person | Mexico City | Mexico City | Mexico |
 | [Season of AI: Easier cloud deployment with GitHub Copilot for Azure](https://mvp.microsoft.com/en-US/events/46219) | Thursday, March 27, 2025 | In person | Machakos |   | Kenya |
 | [Exploring the Best of Microsoft AI @ Ignite – Season of AI (Season 3)](https://new.express.adobe.com/webpage/8mRWu1YSiV73P) | Friday, March 28, 2025 | In person | Udaipur  | Rajasthan  | India |
-| [Season of AI 3](https://mvp.microsoft.com/en-US/events/47925) | Sunday, March 30, 2025 | Virtual |  |  | India |                                                                                                                                                                                                    
+| [Season of AI 3](https://mvp.microsoft.com/en-US/events/47925) | Sunday, March 30, 2025 | Virtual |  |  | India |                                                                                                                                                   
