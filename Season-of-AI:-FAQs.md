@@ -4,7 +4,8 @@
 
 1. **Can I still get a gift?**
 
-Gifts are no longer available for Season of AI Microsoft ATI @ Ignite, Season 3. We appreciate your contributions to the community. If you https://aka.ms/RegisterEventSeasonofAI we will promote your event on [Microsoft developer community](https://developer.microsoft.com/en-us/community).  We will be kicking off the Season of Agents soon. Please check https://aka.ms/SeasonofAI for details
+
+     Gifts are no longer available for Season of AI Microsoft ATI @ Ignite, Season 3. We appreciate your contributions to the community. If you [Register your event](https://aka.ms/RegisterEventSeasonofAI) we will promote your event on [Microsoft developer community](https://developer.microsoft.com/en-us/community).  We will be kicking off the Season of Agents soon. Please check https://aka.ms/SeasonofAI for details.
 
 
 1. **Who can participate?**
@@ -13,20 +14,17 @@ Gifts are no longer available for Season of AI Microsoft ATI @ Ignite, Season 3.
 
 1. **What do I need to do to join? How do I sign up?**
 
-    To be eligible, please fill out the form at: https://aka.ms/registereventSeasonofAI. Be sure to include the link to your scheduled Microsoft AI event link available and that you are listed as the speaker. Schedule your Microsoft AI talk to occur between January 1 and March 31, 2025.
+    To be eligible, please fill out the form to [register your event](https://aka.ms/registereventSeasonofAI). Be sure to include the link to your scheduled Microsoft AI event link available and that you are listed as the speaker. Schedule your Microsoft AI talk to occur between January 1 and March 31, 2025.
 
 1. **How do I make sure I'm listed as the Speaker in my Season of AI Meetup event?**
 
     Add speaker's name, bio, and photo to event description or speaker section. 
 
 
-1. **When can I sign up for the community pilot?**
-
-    Speakers can work with user group/program leaders to schedule their event. When the speaker has their event link and they are listed as speaker they can complete the form at: https://aka.ms/registereventSeasonofAI
-
 1. **What are the key dates?**
 
-    All events must take place from January 1 to March 31, 2025. The free gift offer ends on March 14, 2025 at 9 AM Pacific. 
+    All events must take place from January 1 to March 31, 2025. 
+    The free gift offer ends on March 14, 2025 at 9 AM Pacific. 
 
 1. **Is Microsoft AI content available on the GitHub repo?**
 
