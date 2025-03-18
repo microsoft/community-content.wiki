@@ -32,7 +32,7 @@
 
 1. **How will I know if I am selected?**
 
-    The Azure Developer marketing team will let you know if you are eligible via email [Azure-tech-Group@microsoft.com](mailto:Azure-tech-Group@microsoft.com) alias. Please check your spam and junk folders so you don’t miss it.
+    The Azure Developer marketing team will let you know if you are eligible via email [Azure-tech-Group@microsoft.com](mailto:Azure-tech-Group@microsoft.com) alias. Please check your spam and junk folders so you don’t miss it. Please allow 2-5 business days.
 
 1. **How long will it take to get my free speaker gift + attendee stickers?**
 
@@ -62,7 +62,7 @@
 
 1. **Can I still use the Microsoft Season of Agents content if my user group or program is not part of one of the Meetup Pro Networks?**
 
-    Yes! We encourage you to use Microsoft AI content-in-a-box to help you be successful. 
+    Yes! We encourage you to use Microsoft Season of Agents content-in-a-box to help you be successful. 
 
 1. **Will speakers and participants have access to Microsoft's AI services?**
 
