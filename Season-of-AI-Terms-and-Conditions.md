@@ -25,7 +25,7 @@ Program participation closes on June 13, 2025 at 9 AM Pacific Daylight Time.
 
 **5. Selection**
 
-Pending confirmation of eligibility, up to 200 potential free gift offer winners (100 for in person events, 100 for virtual events) will be selected by Microsoft or their Agent from among all eligible entries received on or before June 13, 2025 at 9 AM Pacific Daylight Time (GMT – 8). 
+Pending confirmation of eligibility, up to 200 potential free gift offer winners will be selected by Microsoft or their Agent from among all eligible entries received on or before June 13, 2025 at 9 AM Pacific Daylight Time. 
 
 **6. Free Gift Offer**
 
