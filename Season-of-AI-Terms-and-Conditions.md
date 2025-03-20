@@ -19,7 +19,7 @@ To be eligible for the free gift offer, registrants must do the following:
 1.  Your event must be scheduled between April 1 and June 30, 2025.
 2.  Provide link for your scheduled Microsoft AI event.
 3.  Ensure your name is listed as a Speaker.
-4. Participating user groups/programs include: User groups in the Microsoft supported Meetup Pro Network, active groups on the Meetup platform, Microsoft Reactor, Global AI Community, GitHub Community Leaders, Microsoft Gold Student Ambassador, GitHub Campus Experts, India Azure Developer Community.
+4. Participating user groups/programs include: User groups in the Microsoft supported Meetup Pro Network, active groups on the Meetup platform, Microsoft Reactor, Global AI Community, GitHub Community Leaders, Microsoft Gold Student Ambassador, GitHub Campus Experts, India Azure Developer Community. This includes Microsoft MVPs and Regional Directors also participating in these programs.
 
 Program participation closes on June 13, 2025 at 9 AM Pacific Daylight Time.
 
