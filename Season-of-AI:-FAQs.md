@@ -1,4 +1,4 @@
-# FAQ
+# Frequently Asked Questions (FAQs)
 
 ### Microsoft Season of AI 
 
@@ -47,6 +47,10 @@
 
    Yes, topics check out the [here](https://github.com/microsoft/community-content/tree/main/S4-SeasonOfAgents)
 
+
+1. **What is the "venue pilot" and how can I participate?**
+
+    If you are interested in hosting an in-person event at a select Microsoft office, check out the details at [Microsoft Venue Request Pilot](https://aka.ms/MVPVenuePilot). This pilot runs from April 1 and June 15, 2025. 
 
 1. **Where do I get the content for my talk?**
 
