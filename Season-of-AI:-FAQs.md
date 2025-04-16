@@ -32,7 +32,7 @@
 
 1. **How will I know if I am selected?**
 
-    The Azure Developer marketing team will let you know if you are eligible via email [Azure-tech-Group@microsoft.com](mailto:Azure-tech-Group@microsoft.com) alias. Please check your spam and junk folders so you don’t miss it. Please allow 2-5 business days.
+    The Azure Developer Audience Marketing team will let you know if you are eligible via email [Azure-tech-Group@microsoft.com](mailto:Azure-tech-Group@microsoft.com) alias. Please check your spam and junk folders so you don’t miss it. Please allow 2-5 business days.
 
 1. **How long will it take to get my free speaker gift + attendee stickers?**
 
@@ -48,9 +48,9 @@
    Yes, topics check out the [here](https://github.com/microsoft/community-content/tree/main/S4-SeasonOfAgents)
 
 
-1. **What is the "venue pilot" and how can I participate?**
+1. **What is the MVP "venue pilot" and how can I participate?**
 
-    If you are interested in hosting an in-person event at a select Microsoft office, check out the details at [Microsoft Venue Request Pilot](https://aka.ms/MVPVenuePilot). This pilot runs from April 1 and June 15, 2025. 
+    If you are an MVP interested in hosting an in-person event at a select Microsoft office, check out the details at [Microsoft Venue Request Pilot](https://aka.ms/MVPVenuePilot). This pilot runs from April 1 and June 15, 2025. 
 
 1. **Where do I get the content for my talk?**
 
