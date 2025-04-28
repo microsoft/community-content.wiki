@@ -2,13 +2,24 @@
 
 ### Microsoft Season of AI 
 
+
+1. **Can I still get a free gift?** 
+
+     We've been overwhelmed by your enthusiasm and have reached the limit of our free gifts. Thank you for your amazing response! While we can’t offer any more gifts at this time, we can still promote your event (see details below).
+
+
+1. **Can Microsoft promote my Season of Agents event?** 
+
+     Yes! Please fill out the [Season of Agents Event form](https://aka.ms/registereventSeasonofAI) and we will post your events on the [Microsoft developer community](https://developer.microsoft.com/en-us/community) website.
+
+
 1. **Who can participate?**
 
-    Any speaker who has scheduled a Microsoft Season of Agents event in the participating user groups and programs. These include - User groups in the Microsoft supported Meetup Pro Network, active groups on the Meetup platform, Microsoft Reactor, Global AI Community, GitHub Community Leaders, Microsoft Gold Student Ambassador, GitHub Campus Experts, India Azure Developer Community.
+    Any speaker who has scheduled a Microsoft Season of Agents event in the participating user groups and programs. These include - User groups in the Microsoft supported Meetup Pro Network, active groups on the Meetup platform, Microsoft Reactor, Global AI Community, GitHub Community Leaders, Microsoft Gold Student Ambassador, GitHub Campus Experts, India Azure Developer Community.  This includes Microsoft MVPs and Regional Directors also participating in these programs.
 
 1. **What do I need to do to join? How do I sign up?**
 
-    To be eligible, please fill out the form to [register your event](https://aka.ms/registerseasonofagents). Be sure to include the link to your scheduled Microsoft AI event link available and that you are listed as the speaker. Schedule your Microsoft Season of Agents talk to occur between April 1 and June 30, 2025.
+    To be eligible, please fill out the form to [register your event](https://aka.ms/registereventseasonofagents). Be sure to include the link to your scheduled Microsoft AI event link available and that you are listed as the speaker. Schedule your Microsoft Season of Agents talk to occur between April 1 and June 30, 2025.
 
 1. **How do I make sure I'm listed as the Speaker in my Season of Agents event?**
 
@@ -18,30 +29,12 @@
 1. **What are the key dates?**
 
     All events must take place from April 1 to June 30, 2025. 
-    The free gift offer ends on June 13, 2025 at 9 AM Pacific Daylight time. 
+   
 
-1. **What’s the free gift?**
+1. **How will I know if I am my event is promoted?**
 
-    The first 200 eligible speakers will receive the free gift offer. The gift set includes Microsoft and GitHub stickers and your choice of two of the following gifts - phone stand & charger, tote bag, magic cube, bamboo phone stand.
+    Please check the [Microsoft developer community](https://developer.microsoft.com/en-us/community) website. Updates are weekly. 
 
-    Limit one free gift set per speaker/user group.
-
-1. **When can I expect my free gift?**
-
-    Free gifts will begin shipping in April. Please expect your gift to arrive in 6-8 weeks (hopefully sooner!).
-
-1. **How will I know if I am selected?**
-
-    The Azure Developer Audience Marketing team will let you know if you are eligible via email [Azure-tech-Group@microsoft.com](mailto:Azure-tech-Group@microsoft.com) alias. Please check your spam and junk folders so you don’t miss it. Please allow 2-5 business days.
-
-1. **How long will it take to get my free speaker gift + attendee stickers?**
-
-    Allow up to 6-8 weeks but we hope it gets there faster!
-
-
-1. **I’m a speaker at a Microsoft Reactor and other Season of Agents events are scheduled here, can I get a free gift?**
-
-    Yes, as long as you are a) listed as a speaker in the Microsoft Reactor and b) the topic on Microsoft Season of Agents.  Reminder that speaker gifts are limited to one per speaker.
 
 1. **Is Microsoft Season of Agents content available on the GitHub repo?**
 
