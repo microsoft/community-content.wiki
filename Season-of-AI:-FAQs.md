@@ -1,53 +1,40 @@
 # Frequently Asked Questions (FAQs)
 
-### Microsoft Season of AI 
+### Microsoft Season of AI - MCP 
 
 
-1. **Can I still get a free gift?** 
+1. **Can Microsoft promote my Season of AI-MCP event?** 
 
-     We've been overwhelmed by your enthusiasm and have reached the limit of our free gifts. Thank you for your amazing response! While we can’t offer any more gifts at this time, we can still promote your event (see details below).
-
-
-1. **Can Microsoft promote my Season of Agents event?** 
-
-     Yes! Please fill out the [Season of Agents Event form](https://aka.ms/registereventSeasonofAI) and we will post your events on the [Microsoft developer community](https://developer.microsoft.com/en-us/community) website.
+     Yes! Please fill out the [Season of AI - MCP register event registration form](https://aka.ms/soai/mcp/registerevent) and we will post your events on the [Microsoft developer community](https://aka.ms/soai/mcp/devcom) website.
 
 
 1. **Who can participate?**
 
-    Any speaker who has scheduled a Microsoft Season of Agents event in the participating user groups and programs. These include - User groups in the Microsoft supported Meetup Pro Network, active groups on the Meetup platform, Microsoft Reactor, Global AI Community, GitHub Community Leaders, Microsoft Gold Student Ambassador, GitHub Campus Experts, India Azure Developer Community.  This includes Microsoft MVPs and Regional Directors also participating in these programs.
+    Any speaker who has scheduled a Microsoft Season of AI - MCP event in the participating user groups and programs. These include - User groups in the Microsoft supported Meetup Pro Network, active groups on the Meetup platform, Microsoft Reactor, Global AI Community, GitHub Community Leaders, GitHub Campus Experts, India Azure Developer Community.  This includes Microsoft MVPs and Regional Directors also participating in these programs.
 
 1. **What do I need to do to join? How do I sign up?**
 
-    To be eligible, please fill out the form to [register your event](https://aka.ms/registereventseasonofagents). Be sure to include the link to your scheduled Microsoft AI event link available and that you are listed as the speaker. Schedule your Microsoft Season of Agents talk to occur between April 1 and June 30, 2025.
+    Please fill out the form to [register your event](https://aka.ms/soai/mcp/registerevent). Be sure to include the link to your scheduled Microsoft Season of AI - MCP event link available and that you are listed as the speaker. Schedule your Microsoft Season of AI - MCP talk to occur between October 1, 2025 and January 31, 2026 .
 
-1. **How do I make sure I'm listed as the Speaker in my Season of Agents event?**
 
-    Add speaker's name, bio, and photo to event description or speaker section. 
+1.  **Where do I get the content for my talk?**
 
+    You can find Microsoft Season of AI - MCP curated content in the (https://aka.ms/soai/mcp/ciab)
 
 1. **What are the key dates?**
 
-    All events must take place from April 1 to June 30, 2025. 
+    All events must take place from October 1, 2025 to January 31, 2026. 
    
 
 1. **How will I know if I am my event is promoted?**
 
-    Please check the [Microsoft developer community](https://developer.microsoft.com/en-us/community) website. Updates are weekly. 
+    Please check the [Microsoft developer community](https://aka.ms/soai/mcp/devcom) website. Updates are weekly. 
 
 
-1. **Is Microsoft Season of Agents content available on the GitHub repo?**
+1. **Is Microsoft Season of AI - MCP content available on the GitHub repo?**
 
-   Yes, topics check out the [here](https://github.com/microsoft/community-content/tree/main/S4-SeasonOfAgents)
+   Yes, you can find it [here](https://aka.ms/soai/mcp/ciab)
 
-
-1. **What is the MVP "venue pilot" and how can I participate?**
-
-    If you are an MVP interested in hosting an in-person event at a select Microsoft office, check out the details at [Microsoft Venue Request Pilot](https://aka.ms/MVPVenuePilot). This pilot runs from April 1 and June 15, 2025. 
-
-1. **Where do I get the content for my talk?**
-
-    You can find Microsoft Agents curated content in the [S4-SeasonOfAgents folder](https://github.com/microsoft/community-content/tree/main/S4-SeasonOfAgents).
 
 1. **What is the content format?**
 
@@ -55,11 +42,12 @@
 
 1. **What happens after my talk?**
 
-    Please encourage attendees to take the short, post-event survey via a QR code or https://aka.ms/AttendeesurveySeasonofAI. The survey QR code will be included in the presentation materials.
+     - Please encourage attendees to take the short, post-event survey via a QR code or https://aka.ms/soai/mcp/attendeesurvey. The survey QR code will be included in the presentation materials.  
+     - Speakers are also encouraged to fill out the [organizer survey](https://aka.ms/soai/mcp/organizersurvey) and [Impact report](https://aka.ms/soai/mcp/impactreport) to provide your feedback and insights about the event. 
 
-1. **Can I still use the Microsoft Season of Agents content if my user group or program is not part of one of the Meetup Pro Networks?**
+1. **Can I still use the Microsoft Season of AI - MCP content if my user group or program is not part of one of the Meetup Pro Networks?**
 
-    Yes! We encourage you to use Microsoft Season of Agents content-in-a-box to help you be successful. 
+    Yes! We encourage you to use [Microsoft Season of AI - MCP content-in-a-box](https://aka.ms/soai/mcp/ciab) to help you be successful. 
 
 1. **Will speakers and participants have access to Microsoft's AI services?**
 
