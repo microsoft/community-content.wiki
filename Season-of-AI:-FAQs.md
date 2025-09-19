@@ -12,6 +12,17 @@
 
     Any speaker who has scheduled a Microsoft Season of AI - MCP event in the participating user groups and programs. These include - User groups in the Microsoft supported Meetup Pro Network, active groups on the Meetup platform, Microsoft Reactor, Global AI Community, GitHub Community Leaders, GitHub Campus Experts, India Azure Developer Community.  This includes Microsoft MVPs and Regional Directors also participating in these programs.
 
+1. **What's new for this Season of AI?**
+
+     - [Marketing kit](https://aka.ms/soai/mcp/marketingkit) including templates, images and hashtags 
+     - Organizer kit 
+
+     
+1. **What's new for MVP's?**
+
+     Resources for MVPs (only) to use with Season of AI, check out [jumpstarts](https://aka.ms/mvp/jumpstarts) for more details.
+
+
 1. **What do I need to do to join? How do I sign up?**
 
     Please fill out the form to [register your event](https://aka.ms/soai/mcp/registerevent). Be sure to include the link to your scheduled Microsoft Season of AI - MCP event link available and that you are listed as the speaker. Schedule your Microsoft Season of AI - MCP talk to occur between October 1, 2025 and January 31, 2026 .
