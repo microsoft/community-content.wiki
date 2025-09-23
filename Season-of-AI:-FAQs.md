@@ -20,7 +20,8 @@
      
 1. **What's new for MVP's?**
 
-     Resources for MVPs (only) to use with Season of AI, check out [jumpstarts](https://aka.ms/mvp/jumpstarts) for more details.
+     Resources for MVPs (only) to use with Season of AI, check out [Jumpstarts](https://aka.ms/mvp/jumpstarts) for more details.Three opportunities: (1) Microsoft building venue network (2) Azure Credit for workshops use, and (3) MVP backpack upon completion (see Docs for details)
+
 
 
 1. **What do I need to do to join? How do I sign up?**
@@ -54,7 +55,7 @@
 1. **What happens after my talk?**
 
      - Please encourage attendees to take the short, post-event survey via a QR code or https://aka.ms/soai/mcp/attendeesurvey. The survey QR code will be included in the presentation materials.  
-     - Speakers are also encouraged to fill out the [organizer survey](https://aka.ms/soai/mcp/organizersurvey) and [Impact report](https://aka.ms/soai/mcp/impactreport) to provide your feedback and insights about the event. 
+     - Speakers will be contacted to share photos and success stores and provide feedback and insights about the event.
 
 1. **Can I still use the Microsoft Season of AI - MCP content if my user group or program is not part of one of the Meetup Pro Networks?**
 
