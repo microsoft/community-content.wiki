@@ -15,14 +15,7 @@
 1. **What's new for this Season of AI?**
 
      - [Marketing kit](https://aka.ms/soai/mcp/marketingkit) including templates, images and hashtags 
-     - Organizer kit 
-
-     
-1. **What's new for MVP's?**
-
-     Resources for MVPs (only) to use with Season of AI, check out [Jumpstarts](https://aka.ms/mvp/jumpstarts) for more details.Three opportunities: (1) Microsoft building venue network (2) Azure Credit for workshops use, and (3) MVP backpack upon completion (see Docs for details)
-
-
+     - [Organizer kit](https://github.com/microsoft/community-content/tree/main/Season-of-AI_MCP/Organizer%20Kit) including step by step checklist 
 
 1. **What do I need to do to join? How do I sign up?**
 
