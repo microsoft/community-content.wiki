@@ -10,7 +10,7 @@
 
 1. **Who can participate?**
 
-    Any speaker who has scheduled a Microsoft Season of AI - MCP event in the participating user groups and programs. These include - User groups in the Microsoft supported Meetup Pro Network, active groups on the Meetup platform, Microsoft Reactor, Global AI Community, GitHub Community Leaders, GitHub Campus Experts, India Azure Developer Community.  This includes Microsoft MVPs and Regional Directors also participating in these programs.
+    Any speaker who has scheduled a Microsoft Season of AI - MCP event in the participating user groups and programs. These include - User groups in the Microsoft supported Meetup Pro Network, active groups on the Meetup platform, Microsoft Reactor, Global AI Community, Gold Student Ambassadors, GitHub Community Leaders, GitHub Campus Experts, India Azure Developer Community.  This includes Microsoft MVPs and Regional Directors also participating in these programs.
 
 1. **What's new for this Season of AI?**
 
