@@ -12,7 +12,7 @@
    Build //localhost is a community‑led extension of Microsoft Build where local leaders host **in‑person events** after Build using a Microsoft‑provided content package (keynote video, breakout sessions, and workshops), plus Azure credits to support hands‑on labs.
 
 4. **Who is the audience for Build //localhost?**  
-   The program is designed for developer communities aligned to Build’s focus areas, especially **enterprise developers** and **AI developers**, with an emphasis on practical, hands‑on learning.
+   Developers. The program is designed for developer communities aligned to Build’s focus areas, especially **enterprise developers** and **AI developers**, with an emphasis on practical, hands‑on learning.
 
 ---
 
@@ -29,10 +29,10 @@
 
 ---
 
-### Timeline & Key Dates
+### Application & Key Dates
 
-8. **What happens after I submit the interest form?**  
-   If selected, you’ll receive a formal application. If approved, you’ll receive your Reactor registration link and next‑step instructions.
+8. **Is the application available?**  
+   Yes. You may fill out your [application](https://aka.ms/MicrosoftBuild-localhost-application) now. Please allow 7 business days for review.
 
 9. **What are the key dates for hosts?**  
    - Application period: **April 24 – May 20**  
