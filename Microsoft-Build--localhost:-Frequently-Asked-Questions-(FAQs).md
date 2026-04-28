@@ -1,7 +1,3 @@
-# Frequently Asked Questions (FAQs)
-
-### Microsoft Build //localhost 
-
 ## Build //localhost — Frequently Asked Questions (FAQ)
 
 ### Program Overview
