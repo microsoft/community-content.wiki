@@ -42,7 +42,7 @@
    - Debrief session: **July (TBD)**
 
 10. **How long does application review take?**  
-    Approximately **5–7 business days**.
+    Approximately 7 business days.
 
 ---
 
@@ -60,7 +60,7 @@
     Yes — events must be **in person** with a minimum of **30 attendees**.
 
 13. **Do events have to be in June?**  
-    Yes — the program window is designed to be completed by **June 26**.
+    Yes — the program window is designed for events to be completed by **June 26**.
 
 14. **Can I host virtually or as a hybrid event?**  
     No. Build //localhost events are **in‑person only**.
