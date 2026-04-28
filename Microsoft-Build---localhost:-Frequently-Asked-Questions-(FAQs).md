@@ -125,3 +125,28 @@
 27. **Is a Microsoft FTE required to use a Microsoft venue?**  
 
 
+Yes — a Microsoft FTE must be onsite for the full event.
+
+28. **Do events have to be hosted in a Microsoft office?**  
+    No — Microsoft offices are optional, not a requirement.
+
+29. **Can I use a third‑party venue?**  
+    Yes — reimbursement rules depend on whether the host is MVP or non‑MVP.
+
+---
+
+### Funding & Reimbursements
+
+30. **Do you provide travel support for hosts or speakers?**  
+    No.
+
+31. **What reimbursement is available for MVP‑led events?**  
+    Subject to availability and local FTE support:
+    - Microsoft venue and food & beverage reimbursement up to **$500** (via MVP Jumpstarts), or  
+- If a Microsoft venue isn’t available, reimbursement up to **$300**
+
+32. **What reimbursement is available for non‑MVP‑led events?**  
+    - Venue reimbursement up to **$300**  
+    - Food & beverage reimbursement up to **$200**
+
+
