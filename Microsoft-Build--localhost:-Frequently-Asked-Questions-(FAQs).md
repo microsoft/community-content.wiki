@@ -19,7 +19,7 @@
 ### Eligibility & Hosting
 
 5. **Who can host a Build //localhost event?**  
-   The program is designed to work with community leaders, including **Microsoft MVPs / RDs** and **Azure Tech Group leaders**.
+   Community leaders including **Microsoft MVPs / RDs** and **Azure Tech Groups organizers** only.
 
 6. **Does being an MVP increase the chance of being approved?**  
    No.
