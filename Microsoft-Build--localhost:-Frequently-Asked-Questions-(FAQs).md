@@ -3,7 +3,7 @@
 ### Program Overview
 
 1. **When is Microsoft Build //localhost 2026?**  
-   Build //localhost events are scheduled to take place between **June 9–26, 2026**.
+   Build //localhost events are scheduled to take place between **June 4–26, 2026**.
 
 2. **When is Microsoft Build 2026?**  
    Microsoft Build is scheduled for **June 2–3, 2026** in San Francisco.
@@ -37,7 +37,7 @@
 9. **What are the key dates for hosts?**  
    - Application period: **April 24 – May 20**  
    - Know Before You Go session: **June 8**  
-   - Event delivery window: **June 9 – June 26**  
+   - Event delivery window: **June 4 – June 26**  
    - Reimbursement paperwork due: **June 30**  
    - Debrief session: **July (TBD)**
 
