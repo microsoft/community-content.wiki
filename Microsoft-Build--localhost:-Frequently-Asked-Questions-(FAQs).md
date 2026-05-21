@@ -31,8 +31,8 @@
 
 ### Application & Key Dates
 
-8. **Is the application available?**  
-   Yes. You may fill out your [application](https://aka.ms/MicrosoftBuild-localhost-application) now. Please allow 7 business days for review.
+8. **Application is now closed.**  
+   
 
 9. **What are the key dates for hosts?**  
    - Application period: **April 24 – May 20**  
@@ -41,8 +41,7 @@
    - Reimbursement paperwork due: **June 30**  
    - Debrief session: **July (TBD)**
 
-10. **How long does application review take?**  
-    Approximately 7 business days.
+10. This marketing toolkit provides everything you need to successfully promote your Build //localhost event. All materials are ready to customize with your event details. [Marketing Toolkit](https://aka.ms/MicrosoftBuild-localhost-marketingtoolkit)
 
 ---
 
