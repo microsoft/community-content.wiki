@@ -2,196 +2,188 @@
 
 ### Registrations & Communications
 
-1. **What communications are sent to registrants and when?**  
-   Registrants will automatically receive:
-   - **Registration Confirmation:** Immediately after registering  
-   - **Reminder Emails:**
-     - 72 hours before the event  
-     - 24 hours before the event  
-   - **Thank You Email:** 48 hours after the event  
+**What communications are sent to registrants and when?**  
+Registrants will automatically receive:
+- **Registration Confirmation:** Immediately after registering  
+- **Reminder Emails:**
+  - 72 hours before the event  
+  - 24 hours before the event  
+- **Thank You Email:** 48 hours after the event  
 
 ---
 
-2. **What should registrants know?**  
-   Registrants are informed that:
-   - Space is limited and **unregistered guests are not allowed**  
-   - They should **cancel their registration if they can no longer attend**  
-   - They may be asked to **present their registration confirmation email at entry**  
+**What should registrants know?**  
+Registrants are informed that:
+- Space is limited and **unregistered guests are not allowed**  
+- They should **cancel their registration if they can no longer attend**  
+- They may be asked to **present their registration confirmation email at entry**  
 
 ---
 
-3. **Do registrants need to bring a laptop?**  
-   It is **highly recommended**, as many events include hands-on labs.
+**Do registrants need to bring a laptop?**  
+It is **highly recommended**, as many events include hands-on labs.
 
 ---
 
-4. **Can people register on the day of the event?**  
-   Yes—**if space is still available** and there are **no security restrictions** for building entry (e.g., no pre-submitted list required).
+**Can people register on the day of the event?**  
+Yes—**if space is still available** and there are **no security restrictions** for building entry (e.g., no pre-submitted list required).
 
 ---
 
-5. **What do I need to do if my event is held in a Microsoft-owned facility?**  
-   You will receive a security confirmation email from **ATC@Microsoft.com** asking how attendees will gain entry.  
+**What do I need to do if my event is held in a Microsoft-owned facility?**  
+You will receive a security confirmation email from **ATC@Microsoft.com** asking how attendees will gain entry.  
 
-   You must confirm whether a registrant list is required:
-   - **No:** Attendees will show their confirmation email at entry  
-   - **Yes:** Provide the Microsoft Security/Lobby Host contact name and email, and confirm:
-     - What attendee information is required  
-     - The date the list is needed  
+You must confirm whether a registrant list is required:
+- **No:** Attendees will show their confirmation email at entry  
+- **Yes:** Provide the Microsoft Security/Lobby Host contact name and email, and confirm:
+  - What attendee information is required  
+  - The date the list is needed  
 
-   If a list is required, you must also:
-   - Respond to the security confirmation email  
-   - Share Security/Lobby Host contact details  
-   - Confirm required fields (e.g., name, email)  
-   - Confirm the submission deadline  
+If a list is required, you must also:
+- Respond to the security confirmation email  
+- Share Security/Lobby Host contact details  
+- Confirm required fields (e.g., name, email)  
+- Confirm the submission deadline  
 
-   This allows us to deliver the list on time and **close registration accordingly**.  
-   **Note:** Registration may close early depending on the deadline provided by Microsoft Security/Lobby Host.
+This allows us to deliver the list on time and **close registration accordingly**.  
+**Note:** Registration may close early depending on the deadline provided by Microsoft Security/Lobby Host.
 
 ---
 
 ### Program Overview
 
-6. **When is Microsoft Build //localhost 2026?**  
-   Build //localhost events are scheduled to take place between **June 4–26, 2026**.
+**When is Microsoft Build //localhost 2026?**  
+Build //localhost events take place between **June 4–26, 2026**.
 
-7. **When is Microsoft Build 2026?**  
-   Microsoft Build is scheduled for **June 2–3, 2026** in San Francisco.
+**When is Microsoft Build 2026?**  
+Microsoft Build is scheduled for **June 2–3, 2026** in San Francisco.
 
-8. **What is Microsoft Build //localhost?**  
-   Build //localhost is a community‑led extension of Microsoft Build where local leaders host **in‑person events** after Build using a Microsoft‑provided content package.
+**What is Microsoft Build //localhost?**  
+A community‑led, in‑person extension of Microsoft Build using Microsoft-provided content.
 
-9. **Who is the audience for Build //localhost?**  
-   Developers, especially **enterprise developers** and **AI developers**, with a focus on hands‑on learning.
+**Who is the audience for Build //localhost?**  
+Developers, especially **enterprise** and **AI developers**, with a focus on hands-on learning.
 
 ---
 
 ### Eligibility & Hosting
 
-10. **Who can host a Build //localhost event?**  
-    Community leaders including **Microsoft MVPs / RDs** and **Azure Tech Groups organizers** only.
+**Who can host a Build //localhost event?**  
+Microsoft MVPs/RDs and Azure Tech Groups organizers.
 
-11. **Does being an MVP increase the chance of being approved?**  
-    No.
+**Does being an MVP increase the chance of approval?**  
+No.
 
-12. **Can one organizer run multiple events?**  
-    Possibly, reviewed on a **case‑by‑case basis**.
+**Can one organizer run multiple events?**  
+Possibly, reviewed case by case.
 
 ---
 
 ### Application & Key Dates
 
-13. **Application is now closed.**
+**Application status**  
+Closed.
 
-14. **What are the key dates for hosts?**  
-   - Application period: **April 24 – May 20**  
-   - Know Before You Go: **June 8**  
-   - Event window: **June 4 – June 26**  
-   - Reimbursement due: **June 30**  
-   - Debrief: **July (TBD)**
+**Key dates for hosts**  
+- Application: **April 24 – May 20**  
+- Know Before You Go: **June 8**  
+- Event window: **June 4 – June 26**  
+- Reimbursement due: **June 30**  
+- Debrief: **July (TBD)**  
 
-15. [Marketing Toolkit](https://aka.ms/MicrosoftBuild-localhost-marketingtoolkit)
+**Marketing toolkit**  
+[View Marketing Toolkit](https://aka.ms/MicrosoftBuild-localhost-marketingtoolkit)
 
 ---
 
 ### Host Responsibilities
 
-16. **What am I committing to as a host?**
-- Propose a **June date and venue**
-- Promote locally (**30+ attendees** target)
+**What am I committing to as a host?**
+- Secure a **June venue and date**
+- Promote your event (**30+ attendees target**)
 - Deliver the provided content
 - Use the **Reactor registration link**
-- Complete post‑event steps
+- Complete post-event steps
 
-17. **Is there a minimum number of attendees?**  
-    Yes — **30 in‑person attendees**.
+**Minimum attendance requirement**  
+At least **30 in-person attendees**.
 
-18. **Do events have to be in June?**  
-    Yes — complete by **June 26**.
+**Are virtual or hybrid events allowed?**  
+No — **in-person only**.
 
-19. **Can I host virtually or as a hybrid event?**  
-    No — **in‑person only**.
+### Event Hosts — After the Event
 
+**How do I report the final total number of attendees to Microsoft?**  
+Go to **Plainsight** and submit the survey.
+
+**How does reimbursement work?**  
+Submit receipts, photos, and attendance data.
 ---
 
 ### Content & Agenda
 
-20. **What content will hosts receive?**  
-    Keynote video, breakout decks, and workshop content.
+**What content is provided?**  
+Keynote video, breakout decks, and workshop materials.
 
-21. **Can hosts customize content?**  
-    Yes, starting from Microsoft-provided materials.
+**Can I customize the content?**  
+Yes.
 
-22. **When is content available?**  
-    **June 2**.
+**When is content available?**  
+Starting **June 2**.
 
-23. **Can hosts access the content earlier than June 2?**  
-    No — **June 2** is the earliest availability date.
-
-24. **Do hosts have to follow a fixed agenda?**  
-    No. Sample agendas will be provided as a starting point.
-
-25. **What topics should we cover?**  
-    Suggested topics include:
-    - **Developer Tools & Frameworks**
-    - **Cloud Platform & Data**
-    - **Model Training**
-    - **Agents & Apps**
-    - **Responsible AI**
+**Is there a fixed agenda?**  
+No — sample agendas are provided.
 
 ---
 
 ### Registration, Tracking, & Reactor
 
-26. **What is Microsoft Reactor?**  
-    The platform for **registration and attendance tracking**.
+**What is Microsoft Reactor?**  
+The platform for **registration and attendance tracking**.
 
-27. **Is Reactor required?**  
-    Yes.
+**Is Reactor required?**  
+Yes.
 
-28. **Can I promote elsewhere?**  
-    Yes—but **registration must go through Reactor**.
+**Can I promote elsewhere?**  
+Yes—but registration must go through Reactor.
 
-29. **Can hosts see registrants?**  
-    No.
+**Can I see registrant data?**  
+No.
 
 ---
 
 ### Venue Support
 
-30. **Do I need to find my own venue?**  
-    Yes.
+**Do I need to find a venue?**  
+Yes.
 
-31. **Can Microsoft provide a Microsoft office as the venue?**  
-    Sometimes (not guaranteed).
+**Can Microsoft provide a venue?**  
+Sometimes (not guaranteed).
 
-32. **Is a Microsoft FTE required to use a Microsoft venue?**  
-    Yes.
+**Is an FTE required in Microsoft venues?**  
+Yes.
 
-33. **Do events have to be hosted in a Microsoft office?**  
-    No.
-
-34. **Can I use a third‑party venue?**  
-    Yes.
+**Can I use a third-party venue?**  
+Yes.
 
 ---
 
 ### Funding & Reimbursements
 
-35. **Do you provide travel support for hosts or speakers?**  
-    No.
+**Is travel support provided?**  
+No.
 
-36. **What reimbursement is available for MVP‑led events?**  
-    Up to **$500** (or $300 if no Microsoft venue).
+**MVP reimbursement**  
+Up to **$500** (or $300 without Microsoft venue).
 
-37. **What reimbursement is available for non‑MVP‑led events?**  
-    Up to **$300 venue + $200 food & beverage**.
+**Non-MVP reimbursement**  
+Up to **$300 venue + $200 F&B**.
 
-38. **Are exceptions available for high‑cost cities?**  
-    Yes, case by case.
+**Are exceptions available?**  
+Yes, case by case.
 
-39. **How does reimbursement work?**  
-    Submit receipts, photos, and attendance data.
+**How does reimbursement work?**  
+Submit receipts, photos, and attendance data.
 
-40. **Is there an annual limit on MVP Jumpstarts usage?**  
-    No.
+---
+
