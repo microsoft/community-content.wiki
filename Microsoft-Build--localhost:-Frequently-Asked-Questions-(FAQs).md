@@ -129,7 +129,7 @@ Keynote video, breakout decks, and workshop materials.
 Yes.
 
 **When is content available?**  
-Starting **June 2**.
+Starting **June 4**.
 
 **Is there a fixed agenda?**  
 No — sample agendas are provided.
