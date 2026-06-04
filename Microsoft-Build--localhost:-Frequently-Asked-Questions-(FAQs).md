@@ -45,7 +45,7 @@ Closed (April 24 – May 20).
 - Complete post-event steps (receipts, photos, attendance)
 
 ### What’s the minimum attendance requirement?
-At least 30 in-person attendees.
+At least 30 in-person attendees registered via Reactor registration page.
 
 ### Are virtual or hybrid events allowed?
 No — in-person only.
