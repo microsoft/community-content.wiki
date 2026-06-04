@@ -1,4 +1,4 @@
-## Build //localhost Content Catalog (1 of 2)
+## Build //localhost Content Catalog 
 
 | Track | Type | Title | Links | Abstract |
 |---|---|---|---|---|
@@ -10,7 +10,6 @@
 | Cloud Platform & Data | Breakouts | BRK222: The honest practitioner's take on agentic AI on Kubernetes | [Repo](https://aka.ms/build26/BRK222)  \| [Session Page](https://build.microsoft.com/en-US/sessions/BRK222?source=sessions) | Agentic AI workloads don't behave like normal services. They're stateful, bursty, multi-step, and often span more than a single cluster. Most teams figure this out the hard way. This session is for developers building agentic AI in production. We'll show you how to get the most out of Kubernetes for training, inference, and agent orchestration, covering purpose-built tooling, managed options, open-source inference at scale, and AI-assisted dev tools that support real-world AI operations. |
 | Cloud Platform & Data | Breakouts | BRK223: From rows to reasoning: Designing databases for AI apps and agents | [Repo](https://aka.ms/build26/BRK223)  \| [Session Page](https://build.microsoft.com/en-US/sessions/BRK223?source=sessions) | AI applications and agents require data platforms designed for reasoning, not just transactions. Traditional architectures force developers to stitch data systems together, adding latency and complexity. In this demo-rich session, we’ll show the latest innovations in SQL Database and Cosmos DB, then build an app on Azure HorizonDB, Azure’s new cloud-native PostgreSQL service, to show how AI apps built directly in the database simplifies design and enables reasoning over operational data. |
 
-## Build //localhost Content Catalog (2 of 2)
 
 | Track | Type | Title | Links | Abstract |
 |---|---|---|---|---|
