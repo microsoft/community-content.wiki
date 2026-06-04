@@ -1,5 +1,9 @@
 ## Build //localhost Content Catalog 
 
+**General Build resources:**
+  - [Highlights from Satya Nadella's Opening Keynote | Microsoft Build 2026](https://www.youtube.com/watch?v=ZhZqeo7SD0Y)
+  - [Microsoft Build Live](https://news.microsoft.com/build-2026-live-blog/)
+
 | Track | Type | Title | Links | Abstract |
 |---|---|---|---|---|
 | Developer Tools & Frameworks | Breakouts | BRK207: GitHub Copilot in Visual Studio: Agents That Debug, Profile, and Test | [Repo](https://aka.ms/build26/BRK207)  \| [Session Page](https://build.microsoft.com/en-US/sessions/BRK207?source=sessions) | Every IDE has agentic code generation now, but Visual Studio goes further with built-in agents that tackle what code generation can't. In this demo-heavy session, you'll see agents root-cause bugs using live runtime behavior, pinpoint performance bottlenecks and recommend targeted fixes, and build test coverage to catch regressions before they ship. These aren't just code-writing agents. They help enterprise C#, .NET, and C++ developers improve code quality with expert-level diagnostics. |
