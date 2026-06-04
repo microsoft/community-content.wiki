@@ -66,7 +66,7 @@ Subject to availability and local FTE support, MVP Jumpstarts may support:
 - F&B reimbursement **up to $500**
 
 Requirements:
-- Minimum of 30 attendees
+- Minimum of 30 attendees (registered via Reactor registration page)
 
 If Jumpstart cannot help with a venue:
 - Reimbursement of up to **$300** may be available
@@ -86,7 +86,7 @@ Email: **atc@microsoft.com** (handled case by case).
 No.
 
 ### How does reimbursement work?
-Organizers pay up front and submit the following through **PlainSight**:
+Organizers pay up front and submit the following through [**PlainSight**](https://plainsightevents.com/microsoftbuild):
 - Receipts  
 - Photos  
 - Attendance data  
@@ -169,15 +169,16 @@ Have a contingency plan:
 
 ---
 
-## Content & Agenda
+## [Content](https://aka.ms/MicrosoftBuild-localhost-content) & Agenda
 
-### What content is provided?
+### What content is provided? 
 - Keynote video  
 - Build breakout decks  
 - Workshop materials  
 
 ### When is content available?
 Starting **June 4** (cannot be released earlier).
+[Build content](https://aka.ms/MicrosoftBuild-localhost-content)
 
 ### Can I customize the content?
 Yes — tailor it to your community.
@@ -199,7 +200,7 @@ The platform for event registration and attendance tracking.
 Yes — required for registration, tracking, and reimbursement.
 
 ### When does Reactor registration close?
-The page stays live until the end of your event.
+The page stays live until the end of your event. 
 
 > **Note:** Registration may close earlier if security requires a registrant list.
 
