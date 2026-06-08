@@ -3,6 +3,7 @@
 **General Build resources:**
   - [Highlights from Satya Nadella's Opening Keynote | Microsoft Build 2026](https://www.youtube.com/watch?v=ZhZqeo7SD0Y)
   - [Microsoft Build Live](https://news.microsoft.com/build-2026-live-blog/)
+  - [Microsoft Build 2026](https://news.microsoft.com/build-2026/#)
 
 | Track | Type | Title | Links | Abstract |
 |---|---|---|---|---|
